@@ -8,9 +8,9 @@
 
 ## 🔗 Bağlantılar (Teslim Özeti)
 
-- **Canlı Yayın (GitHub Pages / Vercel):** https://arda-erdem.github.io/AI-Native-Tuval/
+- **Canlı Yayın (Vercel):** https://ai-native-tuval-beta.vercel.app/
+- **Demo Videosu (YouTube · 1–3 dk):** https://youtu.be/WQjPG2gczB4
 - **GitHub Reposu:** https://github.com/Arda-ERDEM/AI-Native-Tuval
-- **Demo Videosu (YouTube · 1–3 dk):** `[YouTube Demo Video Linki Buraya Eklenecek]`
 - **Belirtilmiş Kahin & Determinizm Sözleşmesi:** [`SPEC.md`](./SPEC.md)
 - **Altın Değerli Test Kümesi (Golden Set):** [`tests/golden.json`](./tests/golden.json)
 
