@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "description": "Senin Tuvalin - YZM301 18 Aralık Eval Dersi Sabitlenmiş Altın Değerli Test Kümesi (Golden Set)",
+    "referenceTime": "2026-12-19T15:00:00.000Z",
+    "seed": 42,
+    "temperature": 0
+  },
+  "cases": [
+    {
+      "id": "G01",
+      "intent": "Final sınavıma geri sayım koy",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "countdown",
+        "title": "Final Sınavı Geri Sayım",
+        "w": 4,
+        "h": 2,
+        "accent": "amber",
+        "requiredProps": {
+          "targetDate": "2027-01-15T09:00:00.000Z",
+          "showProgressBar": false
+        }
+      }
+    },
+    {
+      "id": "G02",
+      "intent": "Bugünkü yapılacaklarım",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "todo",
+        "title": "Bugünkü Yapılacaklarım",
+        "w": 4,
+        "h": 3,
+        "accent": "emerald",
+        "requiredProps": {
+          "showProgress": true
+        }
+      }
+    },
+    {
+      "id": "G03",
+      "intent": "İstanbul hava durumu",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "weather",
+        "title": "İstanbul Hava Durumu",
+        "w": 3,
+        "h": 2,
+        "accent": "cyan",
+        "requiredProps": {
+          "city": "İstanbul",
+          "showForecast": false
+        }
+      }
+    },
+    {
+      "id": "G04",
+      "intent": "Ankara 5 günlük hava durumu tahmini",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "weather",
+        "title": "Ankara Hava Durumu",
+        "w": 4,
+        "h": 2,
+        "accent": "cyan",
+        "requiredProps": {
+          "city": "Ankara",
+          "showForecast": true
+        }
+      }
+    },
+    {
+      "id": "G05",
+      "intent": "25 dakikalık pomodoro odak sayacı kur",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "pomodoro",
+        "title": "Derin Odak (Pomodoro)",
+        "w": 3,
+        "h": 2,
+        "accent": "rose",
+        "requiredProps": {
+          "workMinutes": 25,
+          "breakMinutes": 5
+        }
+      }
+    },
+    {
+      "id": "G06",
+      "intent": "Tokyo dünya saati ekle",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "clock",
+        "title": "Tokyo Canlı Saat",
+        "w": 3,
+        "h": 2,
+        "accent": "violet",
+        "requiredProps": {
+          "timezone": "Asia/Tokyo",
+          "cityLabel": "Tokyo"
+        }
+      }
+    },
+    {
+      "id": "G07",
+      "intent": "Haftalık çalışma saatlerim çubuk grafiği",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "chart",
+        "title": "Haftalık Odak Saatleri",
+        "w": 4,
+        "h": 2,
+        "accent": "amber",
+        "requiredProps": {
+          "chartType": "bar",
+          "unit": "saat"
+        }
+      }
+    },
+    {
+      "id": "G08",
+      "intent": "GitHub ve FDE hızlı bağlantılarımı ekle",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "links",
+        "title": "Hızlı Geliştirici Bağlantıları",
+        "w": 3,
+        "h": 2,
+        "accent": "cyan",
+        "requiredProps": {}
+      }
+    },
+    {
+      "id": "G09",
+      "intent": "Her gün 2 litre su içme alışkanlık zinciri",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "habit",
+        "title": "Günlük Su İçme Zinciri",
+        "w": 4,
+        "h": 2,
+        "accent": "emerald",
+        "requiredProps": {
+          "streak": 4
+        }
+      }
+    },
+    {
+      "id": "G10",
+      "intent": "Vize %40 final %60 geçme notu hesaplayıcı koy",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "calculator",
+        "title": "Kişisel Vize-Final Hesaplayıcı",
+        "w": 3,
+        "h": 3,
+        "accent": "violet",
+        "requiredProps": {
+          "mode": "grade",
+          "vizeWeight": 40,
+          "finalWeight": 60
+        }
+      }
+    },
+    {
+      "id": "G11",
+      "intent": "Mikro sponsorluk kiralık piksel duvarı ekle",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "pixel_wall",
+        "title": "Mikro-Sponsorluk Piksel Vitrini",
+        "w": 4,
+        "h": 2,
+        "accent": "amber",
+        "requiredProps": {
+          "currency": "USD",
+          "totalBlocks": 100
+        }
+      }
+    },
+    {
+      "id": "G12",
+      "intent": "Not al: Metamorfik testte girdi değişse de çıktı ilişkisi korunmalıdır",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "note",
+        "title": "Kişisel Hızlı Not",
+        "w": 3,
+        "h": 2,
+        "accent": "violet",
+        "requiredProps": {
+          "tag": "Not"
+        }
+      }
+    },
+    {
+      "id": "G13",
+      "intent": "Canlı dolar ve euro döviz kuru kutusu ekle",
+      "expectedAction": "create",
+      "expectedWidget": {
+        "type": "currency",
+        "title": "Canlı Döviz & Kur Takibi",
+        "w": 4,
+        "h": 2,
+        "accent": "emerald",
+        "requiredProps": {
+          "baseCurrency": "EUR"
+        }
+      }
+    }
+  ]
+}

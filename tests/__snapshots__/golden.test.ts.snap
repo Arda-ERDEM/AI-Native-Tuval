@@ -1,0 +1,97 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`2. Katman · Golden Set (golden.json) Şema ve Tür Doğrulaması (Türetilmiş Kahin) > tüm altın küme çıktıları kanonik snapshot ile tutarlıdır (.snap) 1`] = `
+[
+  {
+    "action": "create",
+    "id": "G01",
+    "size": "4x2",
+    "title": "Final Sınavı Geri Sayım",
+    "type": "countdown",
+  },
+  {
+    "action": "create",
+    "id": "G02",
+    "size": "4x3",
+    "title": "Bugünkü Yapılacaklarım",
+    "type": "todo",
+  },
+  {
+    "action": "create",
+    "id": "G03",
+    "size": "3x2",
+    "title": "İstanbul Hava Durumu",
+    "type": "weather",
+  },
+  {
+    "action": "create",
+    "id": "G04",
+    "size": "4x2",
+    "title": "Ankara Hava Durumu",
+    "type": "weather",
+  },
+  {
+    "action": "create",
+    "id": "G05",
+    "size": "3x2",
+    "title": "Derin Odak (Pomodoro)",
+    "type": "pomodoro",
+  },
+  {
+    "action": "create",
+    "id": "G06",
+    "size": "3x2",
+    "title": "Tokyo Canlı Saat",
+    "type": "clock",
+  },
+  {
+    "action": "create",
+    "id": "G07",
+    "size": "4x2",
+    "title": "Haftalık Odak Saatleri",
+    "type": "chart",
+  },
+  {
+    "action": "create",
+    "id": "G08",
+    "size": "3x2",
+    "title": "Hızlı Geliştirici Bağlantıları",
+    "type": "links",
+  },
+  {
+    "action": "create",
+    "id": "G09",
+    "size": "4x2",
+    "title": "Günlük Su İçme Zinciri",
+    "type": "habit",
+  },
+  {
+    "action": "create",
+    "id": "G10",
+    "size": "3x3",
+    "title": "Kişisel Vize-Final Hesaplayıcı",
+    "type": "calculator",
+  },
+  {
+    "action": "create",
+    "id": "G11",
+    "size": "4x2",
+    "title": "Mikro-Sponsorluk Piksel Vitrini",
+    "type": "pixel_wall",
+  },
+  {
+    "action": "create",
+    "id": "G12",
+    "size": "3x2",
+    "title": "Kişisel Hızlı Not",
+    "type": "note",
+  },
+  {
+    "action": "create",
+    "id": "G13",
+    "size": "4x2",
+    "title": "Canlı Döviz & Kur Takibi",
+    "type": "currency",
+  },
+]
+`;

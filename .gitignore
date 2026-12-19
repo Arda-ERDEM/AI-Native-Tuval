@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Environment variables & API keys (ASLA COMMIT ETME)
+.env
+.env.*
+!.env.example
+
+# Playwright / Test artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+*.log
